@@ -42,7 +42,8 @@ Utilisez les annotations dynamiques (`$labels` et `$value`) lorsque cela est per
 
 ### 5. Validation
 
-Vérifiez la syntaxe de vos fichiers avec `promtool`, rechargez Prometheus et vérifiez que les nouvelles alertes sont correctement chargées.
+curl -X POST localhost:3001/admin/scenario/high-latency
+curl -X POST localhost:3001/admin/scenario/high-payment-failure
 
 Testez vos alertes en simulant des incidents ou en modifiant temporairement leurs seuils.
 
